@@ -1,0 +1,56 @@
+---
+const title = "AI News Site 2 — Deployed by CLI";
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --fg: #e0e0e0;
+      --accent: #6ee7b7;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    h1 {
+      font-size: clamp(2rem, 6vw, 4rem);
+      background: linear-gradient(135deg, var(--accent), #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+    p { font-size: 1.2rem; color: #999; margin-bottom: 0.5rem; }
+    .badge {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.6rem 1.4rem;
+      border-radius: 9999px;
+      background: rgba(110,231,183,0.15);
+      color: var(--accent);
+      font-size: 0.9rem;
+      border: 1px solid rgba(110,231,183,0.3);
+    }
+  </style>
+</head>
+<body>
+  <h1>🚀 AI News Site 2</h1>
+  <p>Successfully deployed via Vercel CLI</p>
+  <p>Proving automated end-to-end deployment works.</p>
+  <span class="badge">✅ Live on Vercel</span>
+</body>
+</html>
